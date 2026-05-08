@@ -1,0 +1,22 @@
+{
+  "zones": ["X", "FL", "FC", "FR", "SL", "SR", "RL", "RC", "RR"],
+  "actors": ["E", "V", "V+", "M", "M+", "B", "B+", "P", "P+", "O", "O+"],
+  "events": [
+    "CUT_IN",
+    "MERGE",
+    
+    "OVERTAKE",
+    "FOLLOW",
+    
+    "TURN_LEFT",
+    "TURN_RIGHT",
+    "U_TURN",
+    
+    "STOP",
+    
+   "SLOW_DOWN",
+   "DEVIATE",
+   "CROSS "
+  ],
+   "relations": ["cause", "effect"]
+}
